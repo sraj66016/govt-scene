@@ -1,0 +1,41 @@
+/* Scheme Card */
+.scheme-card {
+  background: white;
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0px 3px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.3s ease, color 0.3s ease;
+  color: #004080; /* Default text color */
+}
+
+.scheme-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0px 5px 12px rgba(0,0,0,0.15);
+  background: #bbf383; /* Light blue background on hover */
+  color: #000d80;       /* Text color can also change if needed */
+}
+
+/* Scheme Card Heading */
+.scheme-card h3 {
+  margin: 0 0 10px 0;
+  color: inherit; /* Inherit color from card */
+  font-size: 18px;
+}
+
+/* Learn More Button */
+.scheme-card a {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: none;
+  color: #fff;
+  background: #0073e6;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: bold;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.scheme-card:hover a {
+  background: #1800b5; /* Optional: darker button when card is hovered */
+}

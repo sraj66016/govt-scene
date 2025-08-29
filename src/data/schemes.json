@@ -1,0 +1,11 @@
+[
+  { "id": 1, "name": "PM Kisan Yojana", "sector": "Agriculture", "state": "All India", "link": "https://pmkisan.gov.in/" },
+  { "id": 2, "name": "Startup India", "sector": "Entrepreneurship", "state": "All India", "link": "https://www.startupindia.gov.in/" },
+  { "id": 3, "name": "Kanyashree Prakalpa", "sector": "Education", "state": "West Bengal", "link": "https://wbkanyashree.gov.in/" },
+  { "id": 4, "name": "Ayushman Bharat", "sector": "Health", "state": "All India", "link": "https://pmjay.gov.in/" },
+  { "id": 5, "name": "Mission Shakti", "sector": "Women Empowerment", "state": "Odisha", "link": "https://wcd.odisha.gov.in/" },
+  { "id": 6, "name": "Digital India", "sector": "Technology", "state": "All India", "link": "https://digitalindia.gov.in/" },
+  { "id": 7, "name": "Swachh Bharat Abhiyan", "sector": "Sanitation", "state": "All India", "link": "https://swachhbharatmission.gov.in/" },
+  { "id": 8, "name": "Pradhan Mantri Awas Yojana", "sector": "Housing", "state": "All India", "link": "https://pmaymis.gov.in/" }
+]
+
